@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌻</text></svg>">
+<title>Skyhold: Verdant Year — make the best gardening game</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">🌻 <b>Skyhold: Verdant Year</b></div>
+  <div class="coins"><span id="coins">🪙 24</span><div class="goalwrap"><div id="goalbar"></div></div><span id="goal">Goal 400 — 6%</span></div>
+  <div class="daybox"><span id="dayline">Day 1 · Spring 1/28</span><span id="weather">☀ Sunny</span></div>
+  <div class="forecast" id="forecast">Next: D2 ☀ D3 ☁ D4 🌧</div>
+  <div class="topbtns">
+    <button id="howbtn" title="How to play">❓ Help</button>
+    <button id="mutebtn">🔊 Sound</button>
+    <button id="endday" class="endday" title="End the day">🌙 End Day</button>
+  </div>
+</header>
+<main id="layout">
+  <aside id="left">
+    <section>
+      <h2 id="toolnow">Tool: 🚰 Watering Can</h2>
+      <div id="tools"></div>
+      <p class="hint">Keys 1–7 switch tools · R refills the can at the well · Space ends the day.</p>
+    </section>
+    <section>
+      <h2>🌱 Seed Inventory</h2>
+      <div id="seeds"></div>
+      <p class="hint">Grey seeds are out of season. Plant two different crops side by side to breed hybrids ✦.</p>
+    </section>
+    <section>
+      <h2>📜 Garden Log</h2>
+      <div id="log" class="log"></div>
+    </section>
+  </aside>
+  <section id="stage">
+    <canvas id="garden" width="860" height="600" aria-label="Skyhold garden: twenty beds, greenhouse, bees, visitors and the Sky Festival"></canvas>
+    <div id="statusbar"><span id="status">Welcome to Skyhold!</span><span id="canline"></span></div>
+    <div id="winbanner" style="display:none">🏆 400 coins! Verdant Garden of the Year — you win! Keep playing or start a new year.</div>
+  </section>
+  <aside id="right">
+    <section>
+      <h2>📅 Season Calendar</h2>
+      <div id="calendar"></div>
+      <div id="ribbon"></div>
+    </section>
+    <section>
+      <h2>🧺 Harvest Basket</h2>
+      <div id="basket"></div>
+    </section>
+    <section>
+      <h2>🍳 Pantry &amp; Bouquets</h2>
+      <div id="pantry"></div>
+    </section>
+    <section>
+      <h2>📦 Market Orders</h2>
+      <div id="orders"></div>
+    </section>
+    <section>
+      <h2>🧑 Visitors</h2>
+      <div id="visitors"></div>
+    </section>
+  </aside>
+</main>
+<footer id="bottombar">
+  <button id="shopbtn">🛒 Shop — seeds &amp; upgrades</button>
+  <button id="kitchenbtn">🍳 Kitchen — 6 recipes</button>
+  <button id="bouquetbtn">💐 Flower Table — 3 bouquets</button>
+  <span id="stats"></span>
+</footer>
+<div id="panel" style="display:none">
+  <div class="panelhead"><span id="paneltitle">Shop</span><button id="panelclose">✕ Close</button></div>
+  <div id="panelbody"></div>
+</div>
+<p id="srstatus" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
